@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-16",
+    "strategy": "三频共振 + 机构多因子分层组合",
+    "dataSource": "Alpaca",
+    "pool": "core",
+    "total": 519,
+    "triggered": 1,
+    "tickers": [
+      "AMT"
+    ]
+  },
+  {
     "date": "2026-12-15",
     "strategy": "三频共振 + 机构多因子分层组合",
     "dataSource": "Alpaca",
@@ -3393,53 +3404,6 @@
       "VZ",
       "DIS",
       "ZS"
-    ]
-  },
-  {
-    "date": "2026-08-10",
-    "strategy": "三频共振 + 机构多因子分层组合",
-    "dataSource": "Alpaca",
-    "pool": "core",
-    "total": 518,
-    "triggered": 37,
-    "tickers": [
-      "MMM",
-      "ABT",
-      "AMZN",
-      "AMCR",
-      "ARES",
-      "ANET",
-      "BRK-B",
-      "BLK",
-      "BKNG",
-      "BF-B",
-      "COF",
-      "COR",
-      "CNC",
-      "CHD",
-      "CL",
-      "DPZ",
-      "ECL",
-      "ERIE",
-      "FERG",
-      "FCX",
-      "GPC",
-      "HD",
-      "IFF",
-      "KKR",
-      "NWS",
-      "ORLY",
-      "OMC",
-      "PKG",
-      "PSA",
-      "PHM",
-      "DGX",
-      "RJF",
-      "ROP",
-      "SWK",
-      "SYF",
-      "VZ",
-      "WY"
     ]
   }
 ]
