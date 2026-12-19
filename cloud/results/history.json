@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-19",
+    "strategy": "三频共振 + 机构多因子分层组合",
+    "dataSource": "Alpaca",
+    "pool": "core",
+    "total": 519,
+    "triggered": 3,
+    "tickers": [
+      "HUM",
+      "IQV",
+      "SOLV"
+    ]
+  },
+  {
     "date": "2026-12-17",
     "strategy": "三频共振 + 机构多因子分层组合",
     "dataSource": "Alpaca",
@@ -3260,63 +3273,6 @@
       "TT",
       "UBER",
       "WDAY"
-    ]
-  },
-  {
-    "date": "2026-08-13",
-    "strategy": "三频共振 + 机构多因子分层组合",
-    "dataSource": "Alpaca",
-    "pool": "core",
-    "total": 518,
-    "triggered": 47,
-    "tickers": [
-      "MMM",
-      "ABT",
-      "APD",
-      "ALLE",
-      "AMGN",
-      "APA",
-      "AVY",
-      "AXON",
-      "BNY",
-      "BA",
-      "BKNG",
-      "CCL",
-      "CVX",
-      "CHD",
-      "CLX",
-      "CL",
-      "FANG",
-      "DD",
-      "ERIE",
-      "FERG",
-      "GD",
-      "HSIC",
-      "HUM",
-      "HII",
-      "IEX",
-      "IQV",
-      "J",
-      "KEY",
-      "LH",
-      "MSFT",
-      "MSI",
-      "NTAP",
-      "NWS",
-      "NDSN",
-      "NTRS",
-      "NVDA",
-      "PKG",
-      "PFE",
-      "RVTY",
-      "SHW",
-      "STT",
-      "STE",
-      "SYF",
-      "TTWO",
-      "UBER",
-      "WBD",
-      "ZBRA"
     ]
   }
 ]
