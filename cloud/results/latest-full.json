@@ -99,9 +99,9 @@
   },
   {
     "sym": "ABT",
-    "price": 108.08,
+    "price": 108.02999877929688,
     "composite": {
-      "score": 75,
+      "score": 72,
       "breakdown": [
         {
           "layer": "market",
@@ -127,9 +127,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 71,
+          "score": 64,
           "weight": 37.5,
-          "contribution": 26.6
+          "contribution": 24
         },
         {
           "layer": "quality",
@@ -144,7 +144,7 @@
       "passCount": 2,
       "allPass": false
     },
-    "rsPercentile": 58
+    "rsPercentile": 57
   },
   {
     "sym": "ABBV",
@@ -197,7 +197,7 @@
   },
   {
     "sym": "ACN",
-    "price": 225.375,
+    "price": 225.75999450683594,
     "composite": {
       "score": 79,
       "breakdown": [
@@ -344,9 +344,9 @@
   },
   {
     "sym": "AFL",
-    "price": 116.30000305175781,
+    "price": 116.365,
     "composite": {
-      "score": 49,
+      "score": 35,
       "breakdown": [
         {
           "layer": "market",
@@ -365,9 +365,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 33,
+          "score": 0,
           "weight": 43.7,
-          "contribution": 14.4
+          "contribution": 0
         },
         {
           "layer": "institutional",
@@ -386,16 +386,16 @@
       ]
     },
     "resonance": {
-      "passCount": 1,
+      "passCount": 0,
       "allPass": false
     },
-    "rsPercentile": 46
+    "rsPercentile": 47
   },
   {
     "sym": "A",
     "price": 185.035,
     "composite": {
-      "score": 78,
+      "score": 92,
       "breakdown": [
         {
           "layer": "market",
@@ -414,9 +414,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 67,
+          "score": 100,
           "weight": 43.7,
-          "contribution": 29.3
+          "contribution": 43.7
         },
         {
           "layer": "institutional",
@@ -435,8 +435,8 @@
       ]
     },
     "resonance": {
-      "passCount": 2,
-      "allPass": false
+      "passCount": 3,
+      "allPass": true
     },
     "rsPercentile": 58
   },
@@ -540,7 +540,7 @@
   },
   {
     "sym": "AKAM",
-    "price": 118.58999633789062,
+    "price": 118.53,
     "composite": {
       "score": 81,
       "breakdown": [
@@ -640,7 +640,7 @@
     "sym": "ALGN",
     "price": 147.29,
     "composite": {
-      "score": 27,
+      "score": 42,
       "breakdown": [
         {
           "layer": "market",
@@ -659,9 +659,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 0,
+          "score": 33,
           "weight": 43.7,
-          "contribution": 0
+          "contribution": 14.4
         },
         {
           "layer": "institutional",
@@ -680,14 +680,14 @@
       ]
     },
     "resonance": {
-      "passCount": 0,
+      "passCount": 1,
       "allPass": false
     },
     "rsPercentile": 43
   },
   {
     "sym": "ALLE",
-    "price": 182.635,
+    "price": 182.75999450683594,
     "composite": {
       "score": 66,
       "breakdown": [
@@ -732,7 +732,7 @@
       "passCount": 1,
       "allPass": false
     },
-    "rsPercentile": 84
+    "rsPercentile": 85
   },
   {
     "sym": "LNT",
@@ -836,7 +836,7 @@
     "sym": "GOOGL",
     "price": 293.04,
     "composite": {
-      "score": 27,
+      "score": 41,
       "breakdown": [
         {
           "layer": "market",
@@ -855,9 +855,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 0,
+          "score": 33,
           "weight": 43.7,
-          "contribution": 0
+          "contribution": 14.4
         },
         {
           "layer": "institutional",
@@ -876,7 +876,7 @@
       ]
     },
     "resonance": {
-      "passCount": 0,
+      "passCount": 1,
       "allPass": false
     },
     "rsPercentile": 19
@@ -885,7 +885,7 @@
     "sym": "GOOG",
     "price": 289.14,
     "composite": {
-      "score": 25,
+      "score": 40,
       "breakdown": [
         {
           "layer": "market",
@@ -904,9 +904,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 0,
+          "score": 33,
           "weight": 43.7,
-          "contribution": 0
+          "contribution": 14.4
         },
         {
           "layer": "institutional",
@@ -925,7 +925,7 @@
       ]
     },
     "resonance": {
-      "passCount": 0,
+      "passCount": 1,
       "allPass": false
     },
     "rsPercentile": 18
@@ -983,7 +983,7 @@
     "sym": "AMZN",
     "price": 274.28,
     "composite": {
-      "score": 89,
+      "score": 74,
       "breakdown": [
         {
           "layer": "market",
@@ -1002,9 +1002,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 100,
+          "score": 67,
           "weight": 43.7,
-          "contribution": 43.7
+          "contribution": 29.3
         },
         {
           "layer": "institutional",
@@ -1023,8 +1023,8 @@
       ]
     },
     "resonance": {
-      "passCount": 3,
-      "allPass": true
+      "passCount": 2,
+      "allPass": false
     },
     "rsPercentile": 66
   },
@@ -1226,9 +1226,9 @@
   },
   {
     "sym": "AIG",
-    "price": 77.43000030517578,
+    "price": 77.41,
     "composite": {
-      "score": 34,
+      "score": 37,
       "breakdown": [
         {
           "layer": "market",
@@ -1254,9 +1254,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 41,
+          "score": 48,
           "weight": 37.5,
-          "contribution": 15.4
+          "contribution": 18
         },
         {
           "layer": "quality",
@@ -1275,7 +1275,7 @@
   },
   {
     "sym": "AMT",
-    "price": 204.015,
+    "price": 204.2899932861328,
     "composite": {
       "score": 82,
       "breakdown": [
@@ -1865,7 +1865,7 @@
     "sym": "APP",
     "price": 505.97,
     "composite": {
-      "score": 89,
+      "score": 75,
       "breakdown": [
         {
           "layer": "market",
@@ -1884,9 +1884,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 100,
+          "score": 67,
           "weight": 43.7,
-          "contribution": 43.7
+          "contribution": 29.3
         },
         {
           "layer": "institutional",
@@ -1905,8 +1905,8 @@
       ]
     },
     "resonance": {
-      "passCount": 3,
-      "allPass": true
+      "passCount": 2,
+      "allPass": false
     },
     "rsPercentile": 99
   },
@@ -2894,7 +2894,7 @@
     "sym": "BBY",
     "price": 92.58,
     "composite": {
-      "score": 56,
+      "score": 42,
       "breakdown": [
         {
           "layer": "market",
@@ -2913,9 +2913,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 33,
+          "score": 0,
           "weight": 43.7,
-          "contribution": 14.4
+          "contribution": 0
         },
         {
           "layer": "institutional",
@@ -2934,7 +2934,7 @@
       ]
     },
     "resonance": {
-      "passCount": 1,
+      "passCount": 0,
       "allPass": false
     },
     "rsPercentile": 46
@@ -3137,7 +3137,7 @@
   },
   {
     "sym": "BE",
-    "price": 212.48,
+    "price": 212.4199981689453,
     "composite": {
       "score": 43,
       "breakdown": [
@@ -3382,7 +3382,7 @@
   },
   {
     "sym": "BMY",
-    "price": 56.529998779296875,
+    "price": 56.55,
     "composite": {
       "score": 30,
       "breakdown": [
@@ -3431,7 +3431,7 @@
   },
   {
     "sym": "AVGO",
-    "price": 398.42,
+    "price": 398.3800048828125,
     "composite": {
       "score": 69,
       "breakdown": [
@@ -3921,9 +3921,9 @@
   },
   {
     "sym": "CAH",
-    "price": 278.79,
+    "price": 278.8500061035156,
     "composite": {
-      "score": 85,
+      "score": 83,
       "breakdown": [
         {
           "layer": "market",
@@ -3949,9 +3949,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 98,
+          "score": 92,
           "weight": 37.5,
-          "contribution": 36.7
+          "contribution": 34.5
         },
         {
           "layer": "quality",
@@ -3966,11 +3966,11 @@
       "passCount": 2,
       "allPass": false
     },
-    "rsPercentile": 93
+    "rsPercentile": 94
   },
   {
     "sym": "CCL",
-    "price": 30.510000228881836,
+    "price": 30.51,
     "composite": {
       "score": 80,
       "breakdown": [
@@ -4068,7 +4068,7 @@
   },
   {
     "sym": "CVNA",
-    "price": 80.67,
+    "price": 80.6500015258789,
     "composite": {
       "score": 81,
       "breakdown": [
@@ -4217,7 +4217,7 @@
     "sym": "CBOE",
     "price": 372.965,
     "composite": {
-      "score": 84,
+      "score": 70,
       "breakdown": [
         {
           "layer": "market",
@@ -4236,9 +4236,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 67,
+          "score": 33,
           "weight": 43.7,
-          "contribution": 29.3
+          "contribution": 14.4
         },
         {
           "layer": "institutional",
@@ -4257,7 +4257,7 @@
       ]
     },
     "resonance": {
-      "passCount": 2,
+      "passCount": 1,
       "allPass": false
     },
     "rsPercentile": 98
@@ -4313,9 +4313,9 @@
   },
   {
     "sym": "CDW",
-    "price": 188.05999755859375,
+    "price": 188.01,
     "composite": {
-      "score": 83,
+      "score": 85,
       "breakdown": [
         {
           "layer": "market",
@@ -4341,9 +4341,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 93,
+          "score": 99,
           "weight": 37.5,
-          "contribution": 34.9
+          "contribution": 37.1
         },
         {
           "layer": "quality",
@@ -4358,13 +4358,62 @@
       "passCount": 2,
       "allPass": false
     },
-    "rsPercentile": 98
+    "rsPercentile": 97
   },
   {
     "sym": "COR",
-    "price": 363.3,
+    "price": 363.2799987792969,
     "composite": {
-      "score": 66,
+      "score": 81,
+      "breakdown": [
+        {
+          "layer": "market",
+          "available": true,
+          "score": 100,
+          "weight": 18.7,
+          "contribution": 18.7
+        },
+        {
+          "layer": "sector",
+          "available": false,
+          "score": null,
+          "weight": 0,
+          "contribution": 0
+        },
+        {
+          "layer": "resonance",
+          "available": true,
+          "score": 67,
+          "weight": 43.7,
+          "contribution": 29.3
+        },
+        {
+          "layer": "institutional",
+          "available": true,
+          "score": 87,
+          "weight": 37.5,
+          "contribution": 32.6
+        },
+        {
+          "layer": "quality",
+          "available": false,
+          "score": null,
+          "weight": 0,
+          "contribution": 0
+        }
+      ]
+    },
+    "resonance": {
+      "passCount": 2,
+      "allPass": false
+    },
+    "rsPercentile": 85
+  },
+  {
+    "sym": "CNC",
+    "price": 64.435,
+    "composite": {
+      "score": 53,
       "breakdown": [
         {
           "layer": "market",
@@ -4390,55 +4439,6 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 87,
-          "weight": 37.5,
-          "contribution": 32.6
-        },
-        {
-          "layer": "quality",
-          "available": false,
-          "score": null,
-          "weight": 0,
-          "contribution": 0
-        }
-      ]
-    },
-    "resonance": {
-      "passCount": 1,
-      "allPass": false
-    },
-    "rsPercentile": 84
-  },
-  {
-    "sym": "CNC",
-    "price": 64.435,
-    "composite": {
-      "score": 39,
-      "breakdown": [
-        {
-          "layer": "market",
-          "available": true,
-          "score": 100,
-          "weight": 18.7,
-          "contribution": 18.7
-        },
-        {
-          "layer": "sector",
-          "available": false,
-          "score": null,
-          "weight": 0,
-          "contribution": 0
-        },
-        {
-          "layer": "resonance",
-          "available": true,
-          "score": 0,
-          "weight": 43.7,
-          "contribution": 0
-        },
-        {
-          "layer": "institutional",
-          "available": true,
           "score": 54,
           "weight": 37.5,
           "contribution": 20.2
@@ -4453,7 +4453,7 @@
       ]
     },
     "resonance": {
-      "passCount": 0,
+      "passCount": 1,
       "allPass": false
     },
     "rsPercentile": 51
@@ -4607,9 +4607,9 @@
   },
   {
     "sym": "SCHW",
-    "price": 95.54000091552734,
+    "price": 95.61,
     "composite": {
-      "score": 47,
+      "score": 50,
       "breakdown": [
         {
           "layer": "market",
@@ -4635,9 +4635,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 37,
+          "score": 44,
           "weight": 37.5,
-          "contribution": 13.9
+          "contribution": 16.5
         },
         {
           "layer": "quality",
@@ -4652,11 +4652,11 @@
       "passCount": 1,
       "allPass": false
     },
-    "rsPercentile": 36
+    "rsPercentile": 37
   },
   {
     "sym": "CHTR",
-    "price": 184.47000122070312,
+    "price": 184.56,
     "composite": {
       "score": 64,
       "breakdown": [
@@ -4803,7 +4803,7 @@
   },
   {
     "sym": "CMG",
-    "price": 37.22,
+    "price": 37.16999816894531,
     "composite": {
       "score": 80,
       "breakdown": [
@@ -5048,9 +5048,9 @@
   },
   {
     "sym": "CINF",
-    "price": 180.5500030517578,
+    "price": 180.43,
     "composite": {
-      "score": 57,
+      "score": 60,
       "breakdown": [
         {
           "layer": "market",
@@ -5076,9 +5076,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 64,
+          "score": 71,
           "weight": 37.5,
-          "contribution": 24
+          "contribution": 26.6
         },
         {
           "layer": "quality",
@@ -5146,7 +5146,7 @@
   },
   {
     "sym": "CSCO",
-    "price": 133.19,
+    "price": 133.22999572753906,
     "composite": {
       "score": 96,
       "breakdown": [
@@ -5293,7 +5293,7 @@
   },
   {
     "sym": "CLX",
-    "price": 105.83999633789062,
+    "price": 105.77,
     "composite": {
       "score": 65,
       "breakdown": [
@@ -5489,9 +5489,9 @@
   },
   {
     "sym": "CTSH",
-    "price": 60.63999938964844,
+    "price": 60.65,
     "composite": {
-      "score": 40,
+      "score": 43,
       "breakdown": [
         {
           "layer": "market",
@@ -5517,9 +5517,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 58,
+          "score": 64,
           "weight": 37.5,
-          "contribution": 21.7
+          "contribution": 24
         },
         {
           "layer": "quality",
@@ -5587,9 +5587,9 @@
   },
   {
     "sym": "COIN",
-    "price": 101.72000122070312,
+    "price": 101.67,
     "composite": {
-      "score": 21,
+      "score": 24,
       "breakdown": [
         {
           "layer": "market",
@@ -5615,9 +5615,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 7,
+          "score": 13,
           "weight": 37.5,
-          "contribution": 2.6
+          "contribution": 4.9
         },
         {
           "layer": "quality",
@@ -5832,7 +5832,7 @@
   },
   {
     "sym": "ED",
-    "price": 118.08999633789062,
+    "price": 118.05,
     "composite": {
       "score": 65,
       "breakdown": [
@@ -5981,7 +5981,7 @@
     "sym": "COO",
     "price": 59.09,
     "composite": {
-      "score": 48,
+      "score": 34,
       "breakdown": [
         {
           "layer": "market",
@@ -6000,9 +6000,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 33,
+          "score": 0,
           "weight": 43.7,
-          "contribution": 14.4
+          "contribution": 0
         },
         {
           "layer": "institutional",
@@ -6021,7 +6021,7 @@
       ]
     },
     "resonance": {
-      "passCount": 1,
+      "passCount": 0,
       "allPass": false
     },
     "rsPercentile": 58
@@ -6175,9 +6175,9 @@
   },
   {
     "sym": "CSGP",
-    "price": 32.14,
+    "price": 32.15999984741211,
     "composite": {
-      "score": 38,
+      "score": 35,
       "breakdown": [
         {
           "layer": "market",
@@ -6203,9 +6203,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 51,
+          "score": 44,
           "weight": 37.5,
-          "contribution": 19.1
+          "contribution": 16.5
         },
         {
           "layer": "quality",
@@ -6226,7 +6226,105 @@
     "sym": "COST",
     "price": 1052.13,
     "composite": {
-      "score": 73,
+      "score": 58,
+      "breakdown": [
+        {
+          "layer": "market",
+          "available": true,
+          "score": 100,
+          "weight": 18.7,
+          "contribution": 18.7
+        },
+        {
+          "layer": "sector",
+          "available": false,
+          "score": null,
+          "weight": 0,
+          "contribution": 0
+        },
+        {
+          "layer": "resonance",
+          "available": true,
+          "score": 33,
+          "weight": 43.7,
+          "contribution": 14.4
+        },
+        {
+          "layer": "institutional",
+          "available": true,
+          "score": 66,
+          "weight": 37.5,
+          "contribution": 24.7
+        },
+        {
+          "layer": "quality",
+          "available": false,
+          "score": null,
+          "weight": 0,
+          "contribution": 0
+        }
+      ]
+    },
+    "resonance": {
+      "passCount": 1,
+      "allPass": false
+    },
+    "rsPercentile": 76
+  },
+  {
+    "sym": "CRH",
+    "price": 88.5,
+    "composite": {
+      "score": 26,
+      "breakdown": [
+        {
+          "layer": "market",
+          "available": true,
+          "score": 100,
+          "weight": 18.7,
+          "contribution": 18.7
+        },
+        {
+          "layer": "sector",
+          "available": false,
+          "score": null,
+          "weight": 0,
+          "contribution": 0
+        },
+        {
+          "layer": "resonance",
+          "available": true,
+          "score": 0,
+          "weight": 43.7,
+          "contribution": 0
+        },
+        {
+          "layer": "institutional",
+          "available": true,
+          "score": 19,
+          "weight": 37.5,
+          "contribution": 7.1
+        },
+        {
+          "layer": "quality",
+          "available": false,
+          "score": null,
+          "weight": 0,
+          "contribution": 0
+        }
+      ]
+    },
+    "resonance": {
+      "passCount": 0,
+      "allPass": false
+    },
+    "rsPercentile": 51
+  },
+  {
+    "sym": "CRWD",
+    "price": 259.535,
+    "composite": {
+      "score": 75,
       "breakdown": [
         {
           "layer": "market",
@@ -6252,104 +6350,6 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 66,
-          "weight": 37.5,
-          "contribution": 24.7
-        },
-        {
-          "layer": "quality",
-          "available": false,
-          "score": null,
-          "weight": 0,
-          "contribution": 0
-        }
-      ]
-    },
-    "resonance": {
-      "passCount": 2,
-      "allPass": false
-    },
-    "rsPercentile": 76
-  },
-  {
-    "sym": "CRH",
-    "price": 88.44,
-    "composite": {
-      "score": 28,
-      "breakdown": [
-        {
-          "layer": "market",
-          "available": true,
-          "score": 100,
-          "weight": 18.7,
-          "contribution": 18.7
-        },
-        {
-          "layer": "sector",
-          "available": false,
-          "score": null,
-          "weight": 0,
-          "contribution": 0
-        },
-        {
-          "layer": "resonance",
-          "available": true,
-          "score": 0,
-          "weight": 43.7,
-          "contribution": 0
-        },
-        {
-          "layer": "institutional",
-          "available": true,
-          "score": 25,
-          "weight": 37.5,
-          "contribution": 9.4
-        },
-        {
-          "layer": "quality",
-          "available": false,
-          "score": null,
-          "weight": 0,
-          "contribution": 0
-        }
-      ]
-    },
-    "resonance": {
-      "passCount": 0,
-      "allPass": false
-    },
-    "rsPercentile": 50
-  },
-  {
-    "sym": "CRWD",
-    "price": 259.535,
-    "composite": {
-      "score": 89,
-      "breakdown": [
-        {
-          "layer": "market",
-          "available": true,
-          "score": 100,
-          "weight": 18.7,
-          "contribution": 18.7
-        },
-        {
-          "layer": "sector",
-          "available": false,
-          "score": null,
-          "weight": 0,
-          "contribution": 0
-        },
-        {
-          "layer": "resonance",
-          "available": true,
-          "score": 100,
-          "weight": 43.7,
-          "contribution": 43.7
-        },
-        {
-          "layer": "institutional",
-          "available": true,
           "score": 72,
           "weight": 37.5,
           "contribution": 27
@@ -6364,8 +6364,8 @@
       ]
     },
     "resonance": {
-      "passCount": 3,
-      "allPass": true
+      "passCount": 2,
+      "allPass": false
     },
     "rsPercentile": 48
   },
@@ -6518,7 +6518,7 @@
   },
   {
     "sym": "CVS",
-    "price": 80.43000030517578,
+    "price": 80.42,
     "composite": {
       "score": 26,
       "breakdown": [
@@ -6861,7 +6861,7 @@
   },
   {
     "sym": "DELL",
-    "price": 369.7099914550781,
+    "price": 369.38,
     "composite": {
       "score": 33,
       "breakdown": [
@@ -6906,11 +6906,11 @@
       "passCount": 0,
       "allPass": false
     },
-    "rsPercentile": 6
+    "rsPercentile": 5
   },
   {
     "sym": "DAL",
-    "price": 84.25,
+    "price": 84.33,
     "composite": {
       "score": 56,
       "breakdown": [
@@ -7057,9 +7057,9 @@
   },
   {
     "sym": "FANG",
-    "price": 174.9499969482422,
+    "price": 174.98,
     "composite": {
-      "score": 28,
+      "score": 42,
       "breakdown": [
         {
           "layer": "market",
@@ -7078,9 +7078,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 0,
+          "score": 33,
           "weight": 43.7,
-          "contribution": 0
+          "contribution": 14.4
         },
         {
           "layer": "institutional",
@@ -7099,7 +7099,7 @@
       ]
     },
     "resonance": {
-      "passCount": 0,
+      "passCount": 1,
       "allPass": false
     },
     "rsPercentile": 31
@@ -7155,9 +7155,9 @@
   },
   {
     "sym": "DG",
-    "price": 139.50999450683594,
+    "price": 139.51,
     "composite": {
-      "score": 75,
+      "score": 77,
       "breakdown": [
         {
           "layer": "market",
@@ -7183,9 +7183,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 71,
+          "score": 77,
           "weight": 37.5,
-          "contribution": 26.6
+          "contribution": 28.9
         },
         {
           "layer": "quality",
@@ -7204,7 +7204,7 @@
   },
   {
     "sym": "DLTR",
-    "price": 147.30999755859375,
+    "price": 147.35,
     "composite": {
       "score": 65,
       "breakdown": [
@@ -7253,9 +7253,9 @@
   },
   {
     "sym": "D",
-    "price": 67,
+    "price": 66.9800033569336,
     "composite": {
-      "score": 67,
+      "score": 68,
       "breakdown": [
         {
           "layer": "market",
@@ -7281,9 +7281,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 51,
+          "score": 52,
           "weight": 37.5,
-          "contribution": 19.1
+          "contribution": 19.5
         },
         {
           "layer": "quality",
@@ -7298,7 +7298,7 @@
       "passCount": 2,
       "allPass": false
     },
-    "rsPercentile": 67
+    "rsPercentile": 68
   },
   {
     "sym": "DPZ",
@@ -7400,7 +7400,7 @@
   },
   {
     "sym": "DOV",
-    "price": 196.04,
+    "price": 196.19000244140625,
     "composite": {
       "score": 41,
       "breakdown": [
@@ -7792,7 +7792,7 @@
   },
   {
     "sym": "ECHO",
-    "price": 102.85,
+    "price": 102.88999938964844,
     "composite": {
       "score": 66,
       "breakdown": [
@@ -7941,7 +7941,7 @@
     "sym": "EW",
     "price": 106.095,
     "composite": {
-      "score": 85,
+      "score": 70,
       "breakdown": [
         {
           "layer": "market",
@@ -7960,9 +7960,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 67,
+          "score": 33,
           "weight": 43.7,
-          "contribution": 29.3
+          "contribution": 14.4
         },
         {
           "layer": "institutional",
@@ -7981,7 +7981,7 @@
       ]
     },
     "resonance": {
-      "passCount": 2,
+      "passCount": 1,
       "allPass": false
     },
     "rsPercentile": 90
@@ -8135,7 +8135,7 @@
   },
   {
     "sym": "ETR",
-    "price": 106.7300033569336,
+    "price": 106.75,
     "composite": {
       "score": 44,
       "breakdown": [
@@ -8180,7 +8180,7 @@
       "passCount": 1,
       "allPass": false
     },
-    "rsPercentile": 61
+    "rsPercentile": 62
   },
   {
     "sym": "EOG",
@@ -8233,7 +8233,7 @@
   },
   {
     "sym": "EQT",
-    "price": 48.75,
+    "price": 48.76,
     "composite": {
       "score": 24,
       "breakdown": [
@@ -8282,9 +8282,9 @@
   },
   {
     "sym": "EFX",
-    "price": 172.94,
+    "price": 173.16000366210938,
     "composite": {
-      "score": 48,
+      "score": 49,
       "breakdown": [
         {
           "layer": "market",
@@ -8310,9 +8310,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 77,
+          "score": 80,
           "weight": 37.5,
-          "contribution": 28.9
+          "contribution": 30
         },
         {
           "layer": "quality",
@@ -8327,7 +8327,7 @@
       "passCount": 0,
       "allPass": false
     },
-    "rsPercentile": 81
+    "rsPercentile": 82
   },
   {
     "sym": "EQIX",
@@ -8380,9 +8380,9 @@
   },
   {
     "sym": "ERIE",
-    "price": 250.36,
+    "price": 254.0399932861328,
     "composite": {
-      "score": 46,
+      "score": 43,
       "breakdown": [
         {
           "layer": "market",
@@ -8408,9 +8408,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 72,
+          "score": 66,
           "weight": 37.5,
-          "contribution": 27
+          "contribution": 24.7
         },
         {
           "layer": "quality",
@@ -8576,7 +8576,7 @@
   },
   {
     "sym": "EVRG",
-    "price": 84.62000274658203,
+    "price": 84.6,
     "composite": {
       "score": 67,
       "breakdown": [
@@ -8823,7 +8823,7 @@
     "sym": "EXPE",
     "price": 235.99,
     "composite": {
-      "score": 34,
+      "score": 49,
       "breakdown": [
         {
           "layer": "market",
@@ -8842,9 +8842,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 0,
+          "score": 33,
           "weight": 43.7,
-          "contribution": 0
+          "contribution": 14.4
         },
         {
           "layer": "institutional",
@@ -8863,7 +8863,7 @@
       ]
     },
     "resonance": {
-      "passCount": 0,
+      "passCount": 1,
       "allPass": false
     },
     "rsPercentile": 25
@@ -8968,7 +8968,7 @@
   },
   {
     "sym": "XOM",
-    "price": 160.16,
+    "price": 160.16000366210938,
     "composite": {
       "score": 41,
       "breakdown": [
@@ -9066,7 +9066,7 @@
   },
   {
     "sym": "FDS",
-    "price": 310.44000244140625,
+    "price": 310.275,
     "composite": {
       "score": 60,
       "breakdown": [
@@ -9115,7 +9115,7 @@
   },
   {
     "sym": "FICO",
-    "price": 633.525,
+    "price": 635.1699829101562,
     "composite": {
       "score": 22,
       "breakdown": [
@@ -9143,9 +9143,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 8,
+          "score": 9,
           "weight": 37.5,
-          "contribution": 3
+          "contribution": 3.4
         },
         {
           "layer": "quality",
@@ -9160,7 +9160,7 @@
       "passCount": 0,
       "allPass": false
     },
-    "rsPercentile": 8
+    "rsPercentile": 9
   },
   {
     "sym": "FAST",
@@ -9262,9 +9262,9 @@
   },
   {
     "sym": "FDX",
-    "price": 311.62,
+    "price": 311.5,
     "composite": {
-      "score": 32,
+      "score": 52,
       "breakdown": [
         {
           "layer": "market",
@@ -9283,16 +9283,16 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 0,
+          "score": 33,
           "weight": 43.7,
-          "contribution": 0
+          "contribution": 14.4
         },
         {
           "layer": "institutional",
           "available": true,
-          "score": 35,
+          "score": 51,
           "weight": 37.5,
-          "contribution": 13.1
+          "contribution": 19.1
         },
         {
           "layer": "quality",
@@ -9304,7 +9304,7 @@
       ]
     },
     "resonance": {
-      "passCount": 0,
+      "passCount": 1,
       "allPass": false
     },
     "rsPercentile": 64
@@ -9850,7 +9850,7 @@
   },
   {
     "sym": "FOXA",
-    "price": 74.15,
+    "price": 74.12999725341797,
     "composite": {
       "score": 84,
       "breakdown": [
@@ -9950,7 +9950,7 @@
     "sym": "BEN",
     "price": 31.42,
     "composite": {
-      "score": 36,
+      "score": 50,
       "breakdown": [
         {
           "layer": "market",
@@ -9969,9 +9969,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 0,
+          "score": 33,
           "weight": 43.7,
-          "contribution": 0
+          "contribution": 14.4
         },
         {
           "layer": "institutional",
@@ -9990,7 +9990,7 @@
       ]
     },
     "resonance": {
-      "passCount": 0,
+      "passCount": 1,
       "allPass": false
     },
     "rsPercentile": 34
@@ -10095,9 +10095,9 @@
   },
   {
     "sym": "IT",
-    "price": 174.6,
+    "price": 175.25,
     "composite": {
-      "score": 36,
+      "score": 33,
       "breakdown": [
         {
           "layer": "market",
@@ -10123,9 +10123,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 45,
+          "score": 39,
           "weight": 37.5,
-          "contribution": 16.9
+          "contribution": 14.6
         },
         {
           "layer": "quality",
@@ -10140,7 +10140,7 @@
       "passCount": 0,
       "allPass": false
     },
-    "rsPercentile": 29
+    "rsPercentile": 31
   },
   {
     "sym": "GE",
@@ -10438,7 +10438,7 @@
   },
   {
     "sym": "GIS",
-    "price": 30.93000030517578,
+    "price": 30.955,
     "composite": {
       "score": 24,
       "breakdown": [
@@ -10489,7 +10489,7 @@
     "sym": "GM",
     "price": 91.665,
     "composite": {
-      "score": 91,
+      "score": 77,
       "breakdown": [
         {
           "layer": "market",
@@ -10508,9 +10508,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 100,
+          "score": 67,
           "weight": 43.7,
-          "contribution": 43.7
+          "contribution": 29.3
         },
         {
           "layer": "institutional",
@@ -10529,8 +10529,8 @@
       ]
     },
     "resonance": {
-      "passCount": 3,
-      "allPass": true
+      "passCount": 2,
+      "allPass": false
     },
     "rsPercentile": 68
   },
@@ -10830,7 +10830,7 @@
   },
   {
     "sym": "HAL",
-    "price": 31.010000228881836,
+    "price": 31.015,
     "composite": {
       "score": 24,
       "breakdown": [
@@ -11267,7 +11267,7 @@
       "passCount": 1,
       "allPass": false
     },
-    "rsPercentile": 74
+    "rsPercentile": 75
   },
   {
     "sym": "HD",
@@ -11320,7 +11320,7 @@
   },
   {
     "sym": "HONA",
-    "price": 174.04,
+    "price": 174,
     "composite": {
       "score": 46,
       "breakdown": [
@@ -11614,7 +11614,7 @@
   },
   {
     "sym": "HUBB",
-    "price": 444.7,
+    "price": 444.82000732421875,
     "composite": {
       "score": 43,
       "breakdown": [
@@ -13182,9 +13182,9 @@
   },
   {
     "sym": "KEYS",
-    "price": 307.41,
+    "price": 307.6300048828125,
     "composite": {
-      "score": 31,
+      "score": 29,
       "breakdown": [
         {
           "layer": "market",
@@ -13210,9 +13210,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 33,
+          "score": 27,
           "weight": 37.5,
-          "contribution": 12.4
+          "contribution": 10.1
         },
         {
           "layer": "quality",
@@ -13227,7 +13227,7 @@
       "passCount": 0,
       "allPass": false
     },
-    "rsPercentile": 18
+    "rsPercentile": 19
   },
   {
     "sym": "KMB",
@@ -13378,7 +13378,7 @@
   },
   {
     "sym": "KKR",
-    "price": 94.18000030517578,
+    "price": 94.215,
     "composite": {
       "score": 27,
       "breakdown": [
@@ -13868,7 +13868,7 @@
   },
   {
     "sym": "LII",
-    "price": 356.5799865722656,
+    "price": 356.245,
     "composite": {
       "score": 28,
       "breakdown": [
@@ -13917,7 +13917,7 @@
   },
   {
     "sym": "LLY",
-    "price": 1349.45,
+    "price": 1349.81005859375,
     "composite": {
       "score": 60,
       "breakdown": [
@@ -13962,11 +13962,11 @@
       "passCount": 1,
       "allPass": false
     },
-    "rsPercentile": 75
+    "rsPercentile": 76
   },
   {
     "sym": "LIN",
-    "price": 508.48,
+    "price": 508.25,
     "composite": {
       "score": 52,
       "breakdown": [
@@ -14309,7 +14309,7 @@
   },
   {
     "sym": "LYB",
-    "price": 47.15,
+    "price": 47.130001068115234,
     "composite": {
       "score": 37,
       "breakdown": [
@@ -14456,7 +14456,7 @@
   },
   {
     "sym": "MAR",
-    "price": 403.45001220703125,
+    "price": 403.3,
     "composite": {
       "score": 75,
       "breakdown": [
@@ -14603,7 +14603,7 @@
   },
   {
     "sym": "MRVL",
-    "price": 160.61000061035156,
+    "price": 160.77,
     "composite": {
       "score": 27,
       "breakdown": [
@@ -14897,7 +14897,7 @@
   },
   {
     "sym": "MDT",
-    "price": 94.26000213623047,
+    "price": 94.27,
     "composite": {
       "score": 56,
       "breakdown": [
@@ -15193,7 +15193,7 @@
     "sym": "MCHP",
     "price": 67.33,
     "composite": {
-      "score": 54,
+      "score": 40,
       "breakdown": [
         {
           "layer": "market",
@@ -15212,9 +15212,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 67,
+          "score": 33,
           "weight": 43.7,
-          "contribution": 29.3
+          "contribution": 14.4
         },
         {
           "layer": "institutional",
@@ -15233,7 +15233,7 @@
       ]
     },
     "resonance": {
-      "passCount": 2,
+      "passCount": 1,
       "allPass": false
     },
     "rsPercentile": 19
@@ -15389,7 +15389,7 @@
     "sym": "MRNA",
     "price": 251.02,
     "composite": {
-      "score": 83,
+      "score": 97,
       "breakdown": [
         {
           "layer": "market",
@@ -15408,9 +15408,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 67,
+          "score": 100,
           "weight": 43.7,
-          "contribution": 29.3
+          "contribution": 43.7
         },
         {
           "layer": "institutional",
@@ -15429,8 +15429,8 @@
       ]
     },
     "resonance": {
-      "passCount": 2,
-      "allPass": false
+      "passCount": 3,
+      "allPass": true
     },
     "rsPercentile": 93
   },
@@ -15534,7 +15534,7 @@
   },
   {
     "sym": "MNST",
-    "price": 44.54,
+    "price": 44.52000045776367,
     "composite": {
       "score": 50,
       "breakdown": [
@@ -15926,9 +15926,9 @@
   },
   {
     "sym": "NEM",
-    "price": 108.69000244140625,
+    "price": 108.62,
     "composite": {
-      "score": 29,
+      "score": 32,
       "breakdown": [
         {
           "layer": "market",
@@ -15954,9 +15954,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 28,
+          "score": 35,
           "weight": 37.5,
-          "contribution": 10.5
+          "contribution": 13.1
         },
         {
           "layer": "quality",
@@ -16318,9 +16318,9 @@
   },
   {
     "sym": "NTRS",
-    "price": 156.62,
+    "price": 156.5399932861328,
     "composite": {
-      "score": 34,
+      "score": 31,
       "breakdown": [
         {
           "layer": "market",
@@ -16346,9 +16346,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 41,
+          "score": 34,
           "weight": 37.5,
-          "contribution": 15.4
+          "contribution": 12.7
         },
         {
           "layer": "quality",
@@ -16514,9 +16514,9 @@
   },
   {
     "sym": "NUE",
-    "price": 275.760009765625,
+    "price": 275.835,
     "composite": {
-      "score": 77,
+      "score": 79,
       "breakdown": [
         {
           "layer": "market",
@@ -16542,9 +16542,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 77,
+          "score": 83,
           "weight": 37.5,
-          "contribution": 28.9
+          "contribution": 31.1
         },
         {
           "layer": "quality",
@@ -17251,7 +17251,7 @@
     "sym": "PLTR",
     "price": 208.205,
     "composite": {
-      "score": 79,
+      "score": 93,
       "breakdown": [
         {
           "layer": "market",
@@ -17270,9 +17270,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 67,
+          "score": 100,
           "weight": 43.7,
-          "contribution": 29.3
+          "contribution": 43.7
         },
         {
           "layer": "institutional",
@@ -17291,8 +17291,8 @@
       ]
     },
     "resonance": {
-      "passCount": 2,
-      "allPass": false
+      "passCount": 3,
+      "allPass": true
     },
     "rsPercentile": 66
   },
@@ -17788,7 +17788,7 @@
   },
   {
     "sym": "PNW",
-    "price": 99.65,
+    "price": 99.7699966430664,
     "composite": {
       "score": 36,
       "breakdown": [
@@ -17833,7 +17833,7 @@
       "passCount": 0,
       "allPass": false
     },
-    "rsPercentile": 62
+    "rsPercentile": 63
   },
   {
     "sym": "PNC",
@@ -18376,7 +18376,7 @@
   },
   {
     "sym": "PHM",
-    "price": 113.93000030517578,
+    "price": 113.895,
     "composite": {
       "score": 46,
       "breakdown": [
@@ -18404,9 +18404,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 34,
+          "score": 33,
           "weight": 37.5,
-          "contribution": 12.7
+          "contribution": 12.4
         },
         {
           "layer": "quality",
@@ -18421,7 +18421,7 @@
       "passCount": 1,
       "allPass": false
     },
-    "rsPercentile": 34
+    "rsPercentile": 33
   },
   {
     "sym": "Q",
@@ -18623,7 +18623,7 @@
     "sym": "RL",
     "price": 380.91,
     "composite": {
-      "score": 71,
+      "score": 56,
       "breakdown": [
         {
           "layer": "market",
@@ -18642,9 +18642,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 67,
+          "score": 33,
           "weight": 43.7,
-          "contribution": 29.3
+          "contribution": 14.4
         },
         {
           "layer": "institutional",
@@ -18663,7 +18663,7 @@
       ]
     },
     "resonance": {
-      "passCount": 2,
+      "passCount": 1,
       "allPass": false
     },
     "rsPercentile": 57
@@ -19064,7 +19064,7 @@
     "sym": "RVTY",
     "price": 158.43,
     "composite": {
-      "score": 75,
+      "score": 90,
       "breakdown": [
         {
           "layer": "market",
@@ -19083,9 +19083,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 67,
+          "score": 100,
           "weight": 43.7,
-          "contribution": 29.3
+          "contribution": 43.7
         },
         {
           "layer": "institutional",
@@ -19104,8 +19104,8 @@
       ]
     },
     "resonance": {
-      "passCount": 2,
-      "allPass": false
+      "passCount": 3,
+      "allPass": true
     },
     "rsPercentile": 52
   },
@@ -19162,7 +19162,7 @@
     "sym": "RKT",
     "price": 15.64,
     "composite": {
-      "score": 64,
+      "score": 79,
       "breakdown": [
         {
           "layer": "market",
@@ -19181,9 +19181,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 33,
+          "score": 67,
           "weight": 43.7,
-          "contribution": 14.4
+          "contribution": 29.3
         },
         {
           "layer": "institutional",
@@ -19202,7 +19202,7 @@
       ]
     },
     "resonance": {
-      "passCount": 1,
+      "passCount": 2,
       "allPass": false
     },
     "rsPercentile": 94
@@ -19307,7 +19307,7 @@
   },
   {
     "sym": "ROL",
-    "price": 38.7,
+    "price": 38.66999816894531,
     "composite": {
       "score": 58,
       "breakdown": [
@@ -19650,7 +19650,7 @@
   },
   {
     "sym": "SNDK",
-    "price": 87.44,
+    "price": 87.45999908447266,
     "composite": {
       "score": 25,
       "breakdown": [
@@ -20142,7 +20142,7 @@
     "sym": "SWKS",
     "price": 78.46,
     "composite": {
-      "score": 56,
+      "score": 42,
       "breakdown": [
         {
           "layer": "market",
@@ -20161,9 +20161,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 33,
+          "score": 0,
           "weight": 43.7,
-          "contribution": 14.4
+          "contribution": 0
         },
         {
           "layer": "institutional",
@@ -20182,7 +20182,7 @@
       ]
     },
     "resonance": {
-      "passCount": 1,
+      "passCount": 0,
       "allPass": false
     },
     "rsPercentile": 22
@@ -20385,9 +20385,9 @@
   },
   {
     "sym": "SO",
-    "price": 94.365,
+    "price": 94.37999725341797,
     "composite": {
-      "score": 56,
+      "score": 53,
       "breakdown": [
         {
           "layer": "market",
@@ -20413,9 +20413,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 60,
+          "score": 53,
           "weight": 37.5,
-          "contribution": 22.5
+          "contribution": 19.9
         },
         {
           "layer": "quality",
@@ -20924,7 +20924,7 @@
   },
   {
     "sym": "SYY",
-    "price": 78.585,
+    "price": 78.58000183105469,
     "composite": {
       "score": 47,
       "breakdown": [
@@ -21165,7 +21165,7 @@
       "passCount": 2,
       "allPass": false
     },
-    "rsPercentile": 75
+    "rsPercentile": 76
   },
   {
     "sym": "TRGP",
@@ -21514,7 +21514,7 @@
     "sym": "TPL",
     "price": 279.1700134277344,
     "composite": {
-      "score": 22,
+      "score": 37,
       "breakdown": [
         {
           "layer": "market",
@@ -21533,9 +21533,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 0,
+          "score": 33,
           "weight": 43.7,
-          "contribution": 0
+          "contribution": 14.4
         },
         {
           "layer": "institutional",
@@ -21554,16 +21554,16 @@
       ]
     },
     "resonance": {
-      "passCount": 0,
+      "passCount": 1,
       "allPass": false
     },
     "rsPercentile": 16
   },
   {
     "sym": "TXT",
-    "price": 82.41000366210938,
+    "price": 82.44,
     "composite": {
-      "score": 29,
+      "score": 31,
       "breakdown": [
         {
           "layer": "market",
@@ -21589,9 +21589,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 28,
+          "score": 34,
           "weight": 37.5,
-          "contribution": 10.5
+          "contribution": 12.7
         },
         {
           "layer": "quality",
@@ -21802,7 +21802,7 @@
       "passCount": 1,
       "allPass": false
     },
-    "rsPercentile": 73
+    "rsPercentile": 74
   },
   {
     "sym": "TT",
@@ -22051,7 +22051,7 @@
   },
   {
     "sym": "TWLO",
-    "price": 176.22000122070312,
+    "price": 176.15,
     "composite": {
       "score": 40,
       "breakdown": [
@@ -22390,7 +22390,7 @@
       "passCount": 1,
       "allPass": false
     },
-    "rsPercentile": 71
+    "rsPercentile": 72
   },
   {
     "sym": "UNP",
@@ -22982,9 +22982,9 @@
   },
   {
     "sym": "VZ",
-    "price": 51.290000915527344,
+    "price": 51.31,
     "composite": {
-      "score": 73,
+      "score": 75,
       "breakdown": [
         {
           "layer": "market",
@@ -23010,9 +23010,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 66,
+          "score": 72,
           "weight": 37.5,
-          "contribution": 24.7
+          "contribution": 27
         },
         {
           "layer": "quality",
@@ -23031,9 +23031,9 @@
   },
   {
     "sym": "VRTX",
-    "price": 525.4099731445312,
+    "price": 525.5,
     "composite": {
-      "score": 42,
+      "score": 44,
       "breakdown": [
         {
           "layer": "market",
@@ -23059,9 +23059,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 61,
+          "score": 67,
           "weight": 37.5,
-          "contribution": 22.9
+          "contribution": 25.1
         },
         {
           "layer": "quality",
@@ -23523,7 +23523,7 @@
     "sym": "GWW",
     "price": 1431.3,
     "composite": {
-      "score": 64,
+      "score": 79,
       "breakdown": [
         {
           "layer": "market",
@@ -23542,9 +23542,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 33,
+          "score": 67,
           "weight": 43.7,
-          "contribution": 14.4
+          "contribution": 29.3
         },
         {
           "layer": "institutional",
@@ -23563,7 +23563,7 @@
       ]
     },
     "resonance": {
-      "passCount": 1,
+      "passCount": 2,
       "allPass": false
     },
     "rsPercentile": 78
@@ -23717,9 +23717,9 @@
   },
   {
     "sym": "WM",
-    "price": 241.43,
+    "price": 241.52000427246094,
     "composite": {
-      "score": 67,
+      "score": 64,
       "breakdown": [
         {
           "layer": "market",
@@ -23745,9 +23745,9 @@
         {
           "layer": "institutional",
           "available": true,
-          "score": 89,
+          "score": 83,
           "weight": 37.5,
-          "contribution": 33.4
+          "contribution": 31.1
         },
         {
           "layer": "quality",
@@ -24307,7 +24307,7 @@
     "sym": "WYNN",
     "price": 80.9,
     "composite": {
-      "score": 28,
+      "score": 43,
       "breakdown": [
         {
           "layer": "market",
@@ -24326,9 +24326,9 @@
         {
           "layer": "resonance",
           "available": true,
-          "score": 0,
+          "score": 33,
           "weight": 43.7,
-          "contribution": 0
+          "contribution": 14.4
         },
         {
           "layer": "institutional",
@@ -24347,14 +24347,14 @@
       ]
     },
     "resonance": {
-      "passCount": 0,
+      "passCount": 1,
       "allPass": false
     },
     "rsPercentile": 41
   },
   {
     "sym": "XEL",
-    "price": 80.22,
+    "price": 80.22000122070312,
     "composite": {
       "score": 71,
       "breakdown": [
@@ -24795,7 +24795,7 @@
   },
   {
     "sym": "TTD",
-    "price": 15.329999923706055,
+    "price": 15.35,
     "composite": {
       "score": 72,
       "breakdown": [
@@ -24840,7 +24840,7 @@
       "passCount": 2,
       "allPass": false
     },
-    "rsPercentile": 88
+    "rsPercentile": 89
   },
   {
     "sym": "ANSS",
